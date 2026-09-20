@@ -323,7 +323,7 @@
 				const manualResponse = await fetch('https://wsaihopfsg.github.io/voi_formatter/data-formatter-cheatsheet.md');
 				const manualText = await manualResponse.text();
                 
-				const url = "https://gemini-ai-proxy.wsaiho.workers.dev";
+				const url = "https://voi-formatter.wsaiho.com";
 				const systemInstruction = "You are an expert programming assistant for industrial code scanners. " +
 				"Here is the strict syntax cheat sheet extracted from the device manual:\n\n" +
 				manualText + 
