@@ -27,6 +27,12 @@ Data Formatter commands manipulate a **virtual cursor** along the scanned barcod
     *   *Description:* Sends all characters from the current cursor position to the end of the barcode, followed by the insert character `xx`.
     *   *Syntax:* `F1xx` (where `xx` is the trailing insert character's hex value; 00 is End-of-string filler, no-op separator).
     *   Once you have done this, no further formatting is possible. So this can only be the last command
+    *   *Example:* Remove all occurrence of 2,4,6,8 and all text before $
+    *   *FB0432343638B0000124F100*
+    *   *FB0432343638*: remove "2","4","6","8"
+    *   *B0000124*: search for "$"
+    *   *F100*: Send all with NULL character
+    *   If you do it the other way *B0000124F100FB0432343638*, it won't be correct because no further data format is possible after F100
 
 *   **`F2nnxx`** — **Send a Number of Characters**
     *   *Description:* Sends `nn` characters starting from the current cursor position, followed by the insert character `xx`. If the end of the data is reached before `nn` characters, it stops sending data and inserts `xx`.
