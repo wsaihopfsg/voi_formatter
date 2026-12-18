@@ -26,6 +26,7 @@ Data Formatter commands manipulate a **virtual cursor** along the scanned barcod
 *   **`F1xx`** — **Send All Characters**
     *   *Description:* Sends all characters from the current cursor position to the end of the barcode, followed by the insert character `xx`.
     *   *Syntax:* `F1xx` (where `xx` is the trailing insert character's hex value; 00 is End-of-string filler, no-op separator).
+    *   Once you have done this, no further formatting is possible. So this can only be the last command
 
 *   **`F2nnxx`** — **Send a Number of Characters**
     *   *Description:* Sends `nn` characters starting from the current cursor position, followed by the insert character `xx`. If the end of the data is reached before `nn` characters, it stops sending data and inserts `xx`.
