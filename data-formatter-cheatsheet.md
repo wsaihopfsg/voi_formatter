@@ -33,7 +33,8 @@ Data Formatter commands manipulate a **virtual cursor** along the scanned barcod
     *   *B0000124*: search for "$"
     *   *F100*: Send all with NULL character
     *   If you do it the other way *B0000124F100FB0432343638*, it won't be correct because no further data format is possible after F100
-    *   Do not add *F1* unnecessarily eg After *F3*, don't add *F1* otherwise all the characters after the cursor due to *F3* will be sent also 
+    *   Do not add *F1* unnecessarily eg After *F3*, don't add *F1* otherwise all the characters after the cursor due to *F3* will be sent also
+    *   If xx is unspecified, assume '00' (NUL)
 
 *   **`F2nnxx`** — **Send a Number of Characters**
     *   *Description:* Sends `nn` characters starting from the current cursor position, followed by the insert character `xx`. If the end of the data is reached before `nn` characters, it stops sending data and inserts `xx`.
@@ -45,6 +46,7 @@ Data Formatter commands manipulate a **virtual cursor** along the scanned barcod
 	*   *0D*: Carriage return hex value
 	*   *Input*: 1234567890ABCDEFGHIJ
 	*   *Output*: 1234567890<CR>
+	*   If xx is unspecified, assume '00' (NUL)
 
 *   **`F3ssxx`** — **Send All Characters Up to a Character**
     *   *Description:* Sends all characters starting from the current cursor position up to (but not including) the target character `ss`. Follows with insert character `xx`. **Moves the cursor to `ss`**.
@@ -56,6 +58,7 @@ Data Formatter commands manipulate a **virtual cursor** along the scanned barcod
 	*   *0D*: Carriage return hex value
 	*   *Input*: 1234567890ABCDEFGHIJ
 	*   *Output*: 1234567890ABC<CR>
+	*   If xx is unspecified, assume '00' (NUL)
 
 *   **`E9nn`** — **Send All But the Last Characters**
     *   *Description:* Sends all characters starting from the current cursor position except for the last `nn` characters of the barcode. **Moves the cursor to 1 position past the last sent character**.
