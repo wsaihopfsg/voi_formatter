@@ -35,6 +35,7 @@ Data Formatter commands manipulate a **virtual cursor** along the scanned barcod
     *   If you do it the other way *B0000124F100FB0432343638*, it won't be correct because no further data format is possible after F100
     *   Do not add *F1* unnecessarily eg After *F3*, don't add *F1* otherwise all the characters after the cursor due to *F3* will be sent also
     *   If xx is unspecified, assume '00' (NUL)
+	*   Use F1 only as a last resort 
 
 *   **`F2nnxx`** — **Send a Number of Characters**
     *   *Description:* Sends `nn` characters starting from the current cursor position, followed by the insert character `xx`. If the end of the data is reached before `nn` characters, it stops sending data and inserts `xx`.
