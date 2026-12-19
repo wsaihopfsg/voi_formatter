@@ -421,4 +421,5 @@ This section teaches an AI assistant how to write exact command strings using ch
 * F3: Send All Characters Up to a Character
 * 25: ASCII for '%'
 * 25: ASCII for '%'
+* Output: **57%**
 
