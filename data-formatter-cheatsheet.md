@@ -405,7 +405,7 @@ This section teaches an AI assistant how to write exact command strings using ch
 * 00: <NUL>
 * Output: **ABde 123$45676%79035b**
 
-11. Remove everything before $, including $. Remove everything after %, excluding %. Remove all even digits. **FB053032343638B0000124F501F32525**
+11. Remove everything before $ including $ . Remove everything after % excluding %. Remove all even digits. **FB053032343638B0000124F501F32525**
 * FB: Suppress Characters
 * 05: Number of characters to suppress
 * 30: ASCII for '0'
