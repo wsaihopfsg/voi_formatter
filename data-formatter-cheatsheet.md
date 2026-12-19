@@ -404,3 +404,21 @@ This section teaches an AI assistant how to write exact command strings using ch
 * F1: Send all
 * 00: <NUL>
 * Output: **ABde 123$45676%79035b**
+
+11. Remove everything before $, including $. Remove everything after %, excluding %. Remove all even digits. **FB053032343638B0000124F501F32525**
+* FB: Suppress Characters
+* 05: Number of characters to suppress
+* 30: ASCII for '0'
+* 32: ASCII for '2'
+* 34: ASCII for '4'
+* 36: ASCII for '6'
+* 38: ASCII for '8'
+* B0: Search Forward for a String
+* 0001: Length of string = 1 character
+* 24: ASCII for '$'
+* F5: Move Cursor Forward
+* 01: 1 places
+* F3: Send All Characters Up to a Character
+* 25: ASCII for '%'
+* 25: ASCII for '%'
+
